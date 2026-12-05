@@ -57,7 +57,7 @@ dependencies {
     implementation("com.github.replaymod:remap:SNAPSHOT") {
         exclude("org.jetbrains.kotlin", "kotlin-compiler-embeddable")
     }
-    implementation("net.fabricmc:mapping-io:0.9.1")
+    implementation("net.fabricmc:mapping-io:0.9.2")
     implementation("org.ow2.asm:asm:9.11.1")
 
     compileOnly("net.fabricmc:fabric-loom:1.19-SNAPSHOT")
